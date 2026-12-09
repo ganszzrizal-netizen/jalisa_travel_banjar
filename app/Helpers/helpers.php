@@ -8,7 +8,7 @@ if (! function_exists('waLink')) {
      */
     function waLink(string $message = ''): string
     {
-        $number = preg_replace('/\D+/', '', (string) config('travel.wa_number', '6281234567890'));
+        $number = preg_replace('/\D+/', '', (string) config('travel.wa_number', '6285846690411'));
 
         if (Str::startsWith($number, '0')) {
             $number = '62'.substr($number, 1);
@@ -26,11 +26,11 @@ if (! function_exists('waLink')) {
 
 if (! function_exists('waNumberDisplay')) {
     /**
-     * Human friendly WhatsApp number, e.g. +62 812-3456-7890.
+     * Human friendly WhatsApp number, e.g. +62 858-4669-0411.
      */
     function waNumberDisplay(): string
     {
-        $number = preg_replace('/\D+/', '', (string) config('travel.wa_number', '6281234567890'));
+        $number = preg_replace('/\D+/', '', (string) config('travel.wa_number', '6285846690411'));
 
         if (Str::startsWith($number, '0')) {
             $number = '62'.substr($number, 1);
