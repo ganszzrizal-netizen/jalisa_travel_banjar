@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Isuzu Elf Long">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d2140"/>
+      <stop offset="0.55" stop-color="#081428"/>
+      <stop offset="1" stop-color="#050b18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.74" cy="0.2" r="0.72">
+      <stop offset="0" stop-color="#d4af37" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6f8fb"/>
+      <stop offset="0.55" stop-color="#d2dae5"/>
+      <stop offset="1" stop-color="#98a4b5"/>
+    </linearGradient>
+    <linearGradient id="cab" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef2f7"/>
+      <stop offset="1" stop-color="#b3bfce"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c6e0f5" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#4a7196" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4e2a1"/>
+      <stop offset="1" stop-color="#b8892a"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4af37" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#d4af37" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect width="800" height="520" fill="url(#glow)"/>
+  <g stroke="#ffffff" stroke-opacity="0.045">
+    <path d="M-40 430 L840 300"/><path d="M-40 470 L840 340"/><path d="M-40 510 L840 380"/>
+  </g>
+  <circle cx="120" cy="90" r="3" fill="#d4af37" opacity="0.5"/>
+  <circle cx="700" cy="130" r="2" fill="#ffffff" opacity="0.4"/>
+
+  <g transform="translate(72 140)">
+    <ellipse cx="330" cy="238" rx="316" ry="26" fill="#000000" opacity="0.5"/>
+    <path d="M18 176 L18 72 C18 62 26 56 38 56 L448 56 L448 188 L38 188 C26 188 18 182 18 176 Z" fill="url(#body)"/>
+    <path d="M448 188 L448 92 C448 78 456 68 468 62 L510 46 C520 40 532 38 546 38 L566 38 C588 40 602 58 606 90 L610 160 L610 188 Z" fill="url(#cab)"/>
+    <path d="M486 92 L518 56 C526 50 538 48 550 48 L562 48 C578 50 586 64 590 92 Z" fill="url(#glass)"/>
+    <rect x="462" y="104" width="34" height="30" rx="5" fill="url(#glass)"/>
+    <path d="M18 118 L448 118" stroke="#d4af37" stroke-opacity="0.5" stroke-width="2"/>
+    <rect x="580" y="128" width="24" height="14" rx="7" fill="url(#rim)"/>
+    <rect x="24" y="132" width="16" height="14" rx="6" fill="#c0392b" opacity="0.8"/>
+    <circle cx="148" cy="188" r="48" fill="#11161f"/>
+    <circle cx="148" cy="188" r="28" fill="url(#rim)"/>
+    <circle cx="148" cy="188" r="11" fill="#11161f"/>
+    <circle cx="486" cy="188" r="48" fill="#11161f"/>
+    <circle cx="486" cy="188" r="28" fill="url(#rim)"/>
+    <circle cx="486" cy="188" r="11" fill="#11161f"/>
+  </g>
+  <rect x="80" y="486" width="640" height="3" fill="url(#line)"/>
+</svg>

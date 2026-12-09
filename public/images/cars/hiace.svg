@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Toyota Hiace Commuter">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e2440"/>
+      <stop offset="0.55" stop-color="#081428"/>
+      <stop offset="1" stop-color="#050b18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.75" cy="0.18" r="0.72">
+      <stop offset="0" stop-color="#d4af37" stop-opacity="0.36"/>
+      <stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f9fc"/>
+      <stop offset="0.55" stop-color="#d3dbe6"/>
+      <stop offset="1" stop-color="#9aa6b7"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c6e0f5" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#4a7196" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4e2a1"/>
+      <stop offset="1" stop-color="#b8892a"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4af37" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#d4af37" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect width="800" height="520" fill="url(#glow)"/>
+  <g stroke="#ffffff" stroke-opacity="0.045">
+    <path d="M-40 430 L840 300"/><path d="M-40 470 L840 340"/><path d="M-40 510 L840 380"/>
+  </g>
+  <circle cx="130" cy="80" r="3" fill="#d4af37" opacity="0.5"/>
+  <circle cx="710" cy="140" r="2" fill="#ffffff" opacity="0.4"/>
+
+  <g transform="translate(66 140)">
+    <ellipse cx="334" cy="232" rx="318" ry="26" fill="#000000" opacity="0.5"/>
+    <path d="M18 152 C18 126 30 114 56 108 L78 58 C86 46 100 40 118 40 L552 40 C588 40 606 56 612 90 L616 152 L616 178 C616 186 608 190 598 190 L40 190 C28 190 18 182 18 172 Z" fill="url(#body)"/>
+    <rect x="128" y="60" width="112" height="48" rx="7" fill="url(#glass)"/>
+    <rect x="252" y="60" width="112" height="48" rx="7" fill="url(#glass)"/>
+    <rect x="376" y="60" width="96" height="48" rx="7" fill="url(#glass)"/>
+    <path d="M494 60 L556 60 C578 62 590 74 594 100 L494 100 Z" fill="url(#glass)"/>
+    <path d="M18 138 L616 138" stroke="#d4af37" stroke-opacity="0.5" stroke-width="2"/>
+    <rect x="596" y="130" width="18" height="14" rx="6" fill="url(#rim)"/>
+    <rect x="24" y="130" width="16" height="14" rx="6" fill="#c0392b" opacity="0.8"/>
+    <circle cx="152" cy="186" r="50" fill="#11161f"/>
+    <circle cx="152" cy="186" r="29" fill="url(#rim)"/>
+    <circle cx="152" cy="186" r="11" fill="#11161f"/>
+    <circle cx="486" cy="186" r="50" fill="#11161f"/>
+    <circle cx="486" cy="186" r="29" fill="url(#rim)"/>
+    <circle cx="486" cy="186" r="11" fill="#11161f"/>
+  </g>
+  <rect x="80" y="486" width="640" height="3" fill="url(#line)"/>
+</svg>

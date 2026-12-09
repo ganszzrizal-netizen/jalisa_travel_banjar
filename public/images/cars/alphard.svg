@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Toyota Alphard">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141a26"/>
+      <stop offset="0.55" stop-color="#0a0f1a"/>
+      <stop offset="1" stop-color="#04070d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.2" r="0.75">
+      <stop offset="0" stop-color="#d4af37" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#39414e"/>
+      <stop offset="0.5" stop-color="#1b212b"/>
+      <stop offset="1" stop-color="#0b0f16"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7fa6c6" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#22374c" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7e7ad"/>
+      <stop offset="1" stop-color="#b8892a"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4af37" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#d4af37" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect width="800" height="520" fill="url(#glow)"/>
+  <g stroke="#ffffff" stroke-opacity="0.04">
+    <path d="M-40 430 L840 300"/><path d="M-40 470 L840 340"/><path d="M-40 510 L840 380"/>
+  </g>
+  <circle cx="120" cy="100" r="3" fill="#d4af37" opacity="0.6"/>
+  <circle cx="700" cy="150" r="2" fill="#ffffff" opacity="0.35"/>
+
+  <g transform="translate(72 132)">
+    <ellipse cx="330" cy="244" rx="312" ry="26" fill="#000000" opacity="0.6"/>
+    <path d="M22 150 C22 124 42 114 74 110 L146 100 C176 58 212 40 262 38 L392 38 C440 40 468 62 494 100 L570 112 C602 118 620 132 620 158 L620 174 C620 184 612 190 602 190 L42 190 C32 190 22 182 22 172 Z" fill="url(#body)"/>
+    <path d="M192 96 L246 56 C264 50 286 48 306 48 L306 96 Z" fill="url(#glass)"/>
+    <path d="M322 48 L394 48 C420 50 440 64 458 96 L322 96 Z" fill="url(#glass)"/>
+    <path d="M22 141 L620 141" stroke="#d4af37" stroke-opacity="0.85" stroke-width="2.5"/>
+    <path d="M74 110 L570 112" stroke="#d4af37" stroke-opacity="0.35" stroke-width="1.5"/>
+    <rect x="362" y="117" width="32" height="7" rx="3.5" fill="#d4af37" opacity="0.85"/>
+    <rect x="590" y="130" width="26" height="14" rx="7" fill="url(#rim)"/>
+    <rect x="28" y="130" width="18" height="14" rx="6" fill="#c0392b" opacity="0.8"/>
+    <circle cx="168" cy="188" r="48" fill="#0a0d12"/>
+    <circle cx="168" cy="188" r="28" fill="url(#rim)"/>
+    <circle cx="168" cy="188" r="11" fill="#0a0d12"/>
+    <circle cx="470" cy="188" r="48" fill="#0a0d12"/>
+    <circle cx="470" cy="188" r="28" fill="url(#rim)"/>
+    <circle cx="470" cy="188" r="11" fill="#0a0d12"/>
+  </g>
+  <rect x="80" y="486" width="640" height="3" fill="url(#line)"/>
+</svg>
