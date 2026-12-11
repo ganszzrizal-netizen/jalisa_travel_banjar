@@ -6,8 +6,8 @@
 @section('content')
     @php
         $travel = config('travel');
-        $generalMessage = 'Halo Jalisa Travel, saya ingin bertanya tentang layanan travel.';
-        $bookingMessage = 'Halo Jalisa Travel, saya ingin pesan layanan travel. Mohon info ketersediaan dan harga.';
+        $generalMessage = 'Halo Jalisa Trans, saya ingin bertanya tentang layanan travel.';
+        $bookingMessage = 'Halo Jalisa Trans, saya ingin pesan layanan travel. Mohon info ketersediaan dan harga.';
         $avatarGradients = [
             'from-gold-400 to-amber-600',
             'from-sky-400 to-blue-600',
@@ -118,7 +118,7 @@
     </section>
 
     {{-- ============================ STATS ============================ --}}
-    <section class="relative z-20 mx-auto -mt-14 w-full max-w-6xl px-4 sm:px-6 lg:px-8" aria-label="Statistik Jalisa Travel">
+    <section class="relative z-20 mx-auto -mt-14 w-full max-w-6xl px-4 sm:px-6 lg:px-8" aria-label="Statistik Jalisa Trans">
         <div class="grid grid-cols-2 gap-px overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-2xl shadow-navy-950/50 backdrop-blur md:grid-cols-4">
             @foreach ($stats as $stat)
                 <div class="bg-navy-900/70 px-5 py-7 text-center">
@@ -214,7 +214,7 @@
                     <p class="mt-2 max-w-xs text-sm leading-relaxed text-slate-400">
                         Kami juga menyediakan unit lain untuk rombongan besar. Tanyakan kebutuhan Anda.
                     </p>
-                    <x-wa-button :message="'Halo Jalisa Travel, saya ingin menanyakan ketersediaan armada lain untuk kebutuhan perjalanan saya.'" class="mt-6" size="md">
+                    <x-wa-button :message="'Halo Jalisa Trans, saya ingin menanyakan ketersediaan armada lain untuk kebutuhan perjalanan saya.'" class="mt-6" size="md">
                         Tanya Ketersediaan
                     </x-wa-button>
                 </article>
@@ -245,7 +245,7 @@
                         </p>
                     </div>
 
-                    <x-wa-button :message="'Halo Jalisa Travel, saya ingin konsultasi paket travel yang cocok untuk kebutuhan saya.'" size="lg" class="mt-7">
+                    <x-wa-button :message="'Halo Jalisa Trans, saya ingin konsultasi paket travel yang cocok untuk kebutuhan saya.'" size="lg" class="mt-7">
                         Konsultasi Paket
                     </x-wa-button>
                 </div>
@@ -276,7 +276,7 @@
                                 @foreach ($packages as $package)
                                     @php
                                         $packagePrice = rupiah($package['price']);
-                                        $packageMessage = "Halo Jalisa Travel, saya tertarik paket {$package['name']} ({$package['desc']}) seharga {$packagePrice}. Mohon info ketersediaan dan detailnya.";
+                                        $packageMessage = "Halo Jalisa Trans, saya tertarik paket {$package['name']} ({$package['desc']}) seharga {$packagePrice}. Mohon info ketersediaan dan detailnya.";
                                     @endphp
                                     <tr class="group transition {{ ! empty($package['highlight']) ? 'bg-gold-400/[0.07] hover:bg-gold-400/[0.11]' : 'hover:bg-white/[0.03]' }}">
                                         <td class="px-5 py-5 sm:px-6">
@@ -420,7 +420,7 @@
                             <x-wa-button :message="$generalMessage" size="lg">
                                 Chat WhatsApp Sekarang
                             </x-wa-button>
-                            <a href="tel:+{{ preg_replace('/\D+/', '', $travel['wa_number']) }}"
+                            <a href="tel:+{{ preg_replace('/\D+/', '', $travel['']) }}"
                                class="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-gold-400/50 hover:bg-white/10">
                                 <x-icon name="phone" class="h-4 w-4" />
                                 {{ waNumberDisplay() }}

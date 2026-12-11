@@ -7,7 +7,7 @@
         ['label' => 'Testimoni', 'href' => '#testimoni'],
         ['label' => 'Kontak', 'href' => '#kontak'],
     ];
-    $generalMessage = 'Halo Jalisa Travel, saya ingin bertanya tentang layanan travel.';
+    $generalMessage = 'Halo Jalisa Trans, saya ingin bertanya tentang layanan travel.';
 @endphp
 
 <header x-data="{ open: false, scrolled: false }"
@@ -27,7 +27,7 @@
                 </span>
                 <span class="leading-none">
                     <span class="block font-display text-xl font-bold tracking-tight text-white">
-                        Jalisa<span class="text-gold-400"> Travel</span>
+                        Jalisa<span class="text-gold-400"> Trans</span>
                     </span>
                     <span class="mt-1 block text-[10px] font-medium uppercase tracking-[0.28em] text-slate-400">Jabodetabek &amp; Tour</span>
                 </span>
@@ -45,7 +45,7 @@
             </div>
 
             <div class="hidden items-center gap-3 lg:flex">
-                <a href="tel:+{{ preg_replace('/\D+/', '', config('travel.wa_number')) }}"
+                <a href="tel:+{{ preg_replace('/\D+/', '', config('travel.')) }}"
                    class="text-sm font-semibold text-slate-200 transition hover:text-gold-300">
                     {{ waNumberDisplay() }}
                 </a>

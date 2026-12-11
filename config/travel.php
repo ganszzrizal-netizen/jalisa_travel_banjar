@@ -1,9 +1,9 @@
 <?php
 
 return [
-    'name' => 'Jalisa Travel',
-    'wa_number' => env('WHATSAPP_NUMBER', '6281234567890'),
-    'email' => env('TRAVEL_EMAIL', 'halo@jalisatravel.id'),
+    'name' => 'Jalisa Trans',
+    'wa_number' => env('WHATSAPP_NUMBER', '6285846690411'),
+    'email' => env('TRAVEL_EMAIL', 'halo@jalisatrans.id'),
     'tagline' => 'Perjalanan Nyaman, Penjemputan Tepat Waktu di Jabodetabek',
     'address' => 'Jakarta, Indonesia',
     'hours' => 'Senin - Minggu, 24 Jam',
@@ -140,7 +140,7 @@ return [
             'name' => 'Dimas Pratama',
             'role' => 'Manager Perusahaan',
             'rating' => 5,
-            'message' => 'Sudah beberapa kali pakai Jalisa Travel untuk antar jemput tamu kantor. Pelayanan cepat, profesional, dan harganya masuk akal.',
+            'message' => 'Sudah beberapa kali pakai Jalisa Trans untuk antar jemput tamu kantor. Pelayanan cepat, profesional, dan harganya masuk akal.',
         ],
         [
             'name' => 'Sari & Keluarga',

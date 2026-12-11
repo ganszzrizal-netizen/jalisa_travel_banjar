@@ -1,7 +1,7 @@
 @php
     $travel = config('travel');
     $year = date('Y');
-    $generalMessage = 'Halo Jalisa Travel, saya ingin bertanya tentang layanan travel.';
+    $generalMessage = 'Halo Jalisa Trans, saya ingin bertanya tentang layanan travel.';
     $quickLinks = [
         ['label' => 'Layanan', 'href' => '#layanan'],
         ['label' => 'Armada', 'href' => '#armada'],
@@ -23,7 +23,7 @@
                             <path d="M21.5 15.5 13 11V5.25a1.25 1.25 0 1 0-2.5 0V11l-8.5 4.5v1.75l8.5-2.5v4.25l-2.25 1.75V22L12 21l2.75 1v-1.25L12.5 19v-4.25l9 2.5V15.5Z"/>
                         </svg>
                     </span>
-                    <span class="font-display text-xl font-bold text-white">Jalisa<span class="text-gold-400"> Travel</span></span>
+                    <span class="font-display text-xl font-bold text-white">Jalisa<span class="text-gold-400"> Trans</span></span>
                 </a>
 
                 <p class="mt-5 max-w-sm text-sm leading-relaxed text-slate-400">

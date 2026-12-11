@@ -1,5 +1,5 @@
 @props([
-    'message' => 'Halo Jalisa Travel, saya ingin bertanya tentang layanan travel.',
+    'message' => 'Halo Jalisa Trans, saya ingin bertanya tentang layanan travel.',
     'variant' => 'primary',
     'size' => 'md',
     'icon' => true,

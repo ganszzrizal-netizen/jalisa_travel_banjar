@@ -38,9 +38,9 @@
 
         {{-- Floating WhatsApp --}}
         <div class="fixed bottom-5 right-5 z-50 sm:bottom-7 sm:right-7">
-            <a href="{{ waLink('Halo Jalisa Travel, saya ingin bertanya tentang layanan travel.') }}"
+            <a href="{{ waLink('Halo Jalisa Trans, saya ingin bertanya tentang layanan travel.') }}"
                target="_blank" rel="noopener noreferrer"
-               aria-label="Chat WhatsApp Jalisa Travel"
+               aria-label="Chat WhatsApp Jalisa Trans"
                class="group relative flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_12px_35px_-8px_rgba(37,211,102,0.75)] transition duration-300 hover:scale-110 hover:bg-[#1ebe5b] sm:h-16 sm:w-16">
                 <span class="absolute inset-0 -z-10 animate-ping rounded-full bg-[#25D366]/60"></span>
                 <span class="absolute -inset-1 -z-10 rounded-full bg-[#25D366]/20"></span>
